@@ -1,0 +1,34 @@
+div.container{
+    width: 90%;
+    margin: 0 auto;
+    height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    flex-direction: row;
+    gap: 8px;
+    flex-wrap: nowrap;
+    
+}
+div.box{
+    background-color: blueviolet;
+    height: 200px;
+    width: 200px;
+    box-shadow: 12px 12px 12px gray;
+}
+div.item2{
+    background-color: yellow;
+    flex-basis: 300px;
+    flex-shrink: 3;
+}
+h1{
+    color: black;
+    text-align: center;
+}
+p{
+    color: white;
+    text-align: center;
+}
+
+
+
